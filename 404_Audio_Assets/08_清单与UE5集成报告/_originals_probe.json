@@ -1,0 +1,4988 @@
+[
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\bitcrush-sweep-down.ogg",
+"dur": 1.453958,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\computer-malfunction.ogg",
+"dur": 2.653896,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\corrupted-error-beep.ogg",
+"dur": 1.106646,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\crt-tv-turn-off.ogg",
+"dur": 1.069646,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\crt-tv-turn-on.ogg",
+"dur": 2.109458,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\data-corruption-spreading.ogg",
+"dur": 3.326583,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\dial-up-modem-connecting.ogg",
+"dur": 5.171583,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\digital-crackle-glitch-clicks.ogg",
+"dur": 1.653958,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\digital-data-corruption-glitch.ogg",
+"dur": 1.986625,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\fluorescent-light-flicker-on.ogg",
+"dur": 3.553917,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\game-crash-freeze-buffer-loop.ogg",
+"dur": 2.356625,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\glitch-impact-hit.ogg",
+"dur": 2.043938,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\glitch-noise-burst.ogg",
+"dur": 0.941625,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\glitch-stutter-riser.ogg",
+"dur": 2.959333,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\glitch-transition.ogg",
+"dur": 1.402896,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\glitch-ui-blip.ogg",
+"dur": 0.689646,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\glitch-whoosh.ogg",
+"dur": 1.118479,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\glitchy-power-down.ogg",
+"dur": 2.286625,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\hacking-data-stream.ogg",
+"dur": 3.142271,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\phone-speaker-interference-buzz.ogg",
+"dur": 2.821542,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\power-failure-electrical-buzz.ogg",
+"dur": 2.311563,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\radio-tuning-static.ogg",
+"dur": 3.983583,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\robot-malfunction-wind-down.ogg",
+"dur": 3.086438,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\signal-lost.ogg",
+"dur": 2.607229,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\system-error-glitch-crash.ogg",
+"dur": 1.301646,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\tape-stop-synth-riff.ogg",
+"dur": 1.941625,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\tv-static-burst.ogg",
+"dur": 0.882313,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\tv-static-noise.ogg",
+"dur": 5.061938,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\vhs-tape-tracking-glitch.ogg",
+"dur": 2.936125,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\OGG\\vinyl-stop-short.ogg",
+"dur": 0.976625,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\bitcrush-sweep-down.wav",
+"dur": 1.453958,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\computer-malfunction.wav",
+"dur": 2.653896,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\corrupted-error-beep.wav",
+"dur": 1.106646,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\crt-tv-turn-off.wav",
+"dur": 1.069646,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\crt-tv-turn-on.wav",
+"dur": 2.109458,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\data-corruption-spreading.wav",
+"dur": 3.326583,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\dial-up-modem-connecting.wav",
+"dur": 5.171583,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\digital-crackle-glitch-clicks.wav",
+"dur": 1.653958,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\digital-data-corruption-glitch.wav",
+"dur": 1.986625,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\fluorescent-light-flicker-on.wav",
+"dur": 3.553917,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\game-crash-freeze-buffer-loop.wav",
+"dur": 2.356625,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\glitch-impact-hit.wav",
+"dur": 2.043938,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\glitch-noise-burst.wav",
+"dur": 0.941625,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\glitch-stutter-riser.wav",
+"dur": 2.959333,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\glitch-transition.wav",
+"dur": 1.402896,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\glitch-ui-blip.wav",
+"dur": 0.689646,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\glitch-whoosh.wav",
+"dur": 1.118479,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\glitchy-power-down.wav",
+"dur": 2.286625,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\hacking-data-stream.wav",
+"dur": 3.142271,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\phone-speaker-interference-buzz.wav",
+"dur": 2.821542,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\power-failure-electrical-buzz.wav",
+"dur": 2.311563,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\radio-tuning-static.wav",
+"dur": 3.983583,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\robot-malfunction-wind-down.wav",
+"dur": 3.086438,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\signal-lost.wav",
+"dur": 2.607229,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\system-error-glitch-crash.wav",
+"dur": 1.301646,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\tape-stop-synth-riff.wav",
+"dur": 1.941625,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\tv-static-burst.wav",
+"dur": 0.882313,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\tv-static-noise.wav",
+"dur": 5.061938,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\vhs-tape-tracking-glitch.wav",
+"dur": 2.936125,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "itch_qvantor_glitch_sfx\\chisper-glitch-sound-effects_extracted\\Chisper Glitch Sound Effects\\WAV\\vinyl-stop-short.wav",
+"dur": 0.976625,
+"sr": 48000,
+"ch": 2,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Preview.ogg",
+"dur": 49.224688,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\highDown.ogg",
+"dur": 0.522449,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\highUp.ogg",
+"dur": 0.548571,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\laser1.ogg",
+"dur": 1.100363,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\laser2.ogg",
+"dur": 1.090952,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\laser3.ogg",
+"dur": 0.98449,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\laser4.ogg",
+"dur": 1.131859,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\laser5.ogg",
+"dur": 1.013673,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\laser6.ogg",
+"dur": 0.971383,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\laser7.ogg",
+"dur": 0.932948,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\laser8.ogg",
+"dur": 0.98678,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\laser9.ogg",
+"dur": 1.009388,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\lowDown.ogg",
+"dur": 0.783673,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\lowRandom.ogg",
+"dur": 0.548571,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\lowThreeTone.ogg",
+"dur": 1.018776,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\pepSound1.ogg",
+"dur": 0.522449,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\pepSound2.ogg",
+"dur": 0.548571,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\pepSound3.ogg",
+"dur": 0.444082,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\pepSound4.ogg",
+"dur": 0.626939,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\pepSound5.ogg",
+"dur": 0.626939,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\phaseJump1.ogg",
+"dur": 0.470204,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\phaseJump2.ogg",
+"dur": 0.391837,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\phaseJump3.ogg",
+"dur": 0.444082,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\phaseJump4.ogg",
+"dur": 0.470204,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\phaseJump5.ogg",
+"dur": 0.417959,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\phaserDown1.ogg",
+"dur": 0.470204,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\phaserDown2.ogg",
+"dur": 0.313469,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\phaserDown3.ogg",
+"dur": 0.496327,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\phaserUp1.ogg",
+"dur": 0.496327,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\phaserUp2.ogg",
+"dur": 0.417959,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\phaserUp3.ogg",
+"dur": 0.522449,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\phaserUp4.ogg",
+"dur": 0.365714,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\phaserUp5.ogg",
+"dur": 0.313469,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\phaserUp6.ogg",
+"dur": 0.339592,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\phaserUp7.ogg",
+"dur": 0.365714,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\powerUp1.ogg",
+"dur": 1.201633,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\powerUp10.ogg",
+"dur": 0.653061,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\powerUp11.ogg",
+"dur": 0.679184,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\powerUp12.ogg",
+"dur": 0.862041,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\powerUp2.ogg",
+"dur": 0.470204,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\powerUp3.ogg",
+"dur": 1.149388,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\powerUp4.ogg",
+"dur": 0.548571,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\powerUp5.ogg",
+"dur": 0.444082,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\powerUp6.ogg",
+"dur": 0.444082,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\powerUp7.ogg",
+"dur": 0.522449,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\powerUp8.ogg",
+"dur": 0.574694,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\powerUp9.ogg",
+"dur": 0.548571,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\spaceTrash1.ogg",
+"dur": 1.451315,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\spaceTrash2.ogg",
+"dur": 1.474785,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\spaceTrash3.ogg",
+"dur": 1.535011,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\spaceTrash4.ogg",
+"dur": 1.477256,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\spaceTrash5.ogg",
+"dur": 1.425669,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\threeTone1.ogg",
+"dur": 0.827052,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\threeTone2.ogg",
+"dur": 0.86576,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\tone1.ogg",
+"dur": 0.660726,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\twoTone1.ogg",
+"dur": 0.72381,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\twoTone2.ogg",
+"dur": 0.731247,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\zap1.ogg",
+"dur": 1.018776,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\zap2.ogg",
+"dur": 1.227755,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\zapThreeToneDown.ogg",
+"dur": 1.332245,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\zapThreeToneUp.ogg",
+"dur": 1.201633,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\zapTwoTone.ogg",
+"dur": 1.306122,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_digital_audio\\kenney_digital-audio_extracted\\Audio\\zapTwoTone2.ogg",
+"dur": 1.201633,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_carpet_000.ogg",
+"dur": 0.144785,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_carpet_001.ogg",
+"dur": 0.144785,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_carpet_002.ogg",
+"dur": 0.144785,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_carpet_003.ogg",
+"dur": 0.144785,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_carpet_004.ogg",
+"dur": 0.144785,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_concrete_000.ogg",
+"dur": 0.105918,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_concrete_001.ogg",
+"dur": 0.107642,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_concrete_002.ogg",
+"dur": 0.112789,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_concrete_003.ogg",
+"dur": 0.110499,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_concrete_004.ogg",
+"dur": 0.114354,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_grass_000.ogg",
+"dur": 0.777574,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_grass_001.ogg",
+"dur": 0.673605,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_grass_002.ogg",
+"dur": 0.692449,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_grass_003.ogg",
+"dur": 0.66932,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_grass_004.ogg",
+"dur": 0.590227,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_snow_000.ogg",
+"dur": 0.374218,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_snow_001.ogg",
+"dur": 0.374218,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_snow_002.ogg",
+"dur": 0.374218,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_snow_003.ogg",
+"dur": 0.374218,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_snow_004.ogg",
+"dur": 0.374218,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_wood_000.ogg",
+"dur": 0.249592,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_wood_001.ogg",
+"dur": 0.251565,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_wood_002.ogg",
+"dur": 0.251383,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_wood_003.ogg",
+"dur": 0.251519,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\footstep_wood_004.ogg",
+"dur": 0.247914,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactBell_heavy_000.ogg",
+"dur": 1.480181,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactBell_heavy_001.ogg",
+"dur": 1.740862,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactBell_heavy_002.ogg",
+"dur": 0.697279,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactBell_heavy_003.ogg",
+"dur": 0.653605,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactBell_heavy_004.ogg",
+"dur": 0.301451,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGeneric_light_000.ogg",
+"dur": 0.138685,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGeneric_light_001.ogg",
+"dur": 0.117506,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGeneric_light_002.ogg",
+"dur": 0.139592,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGeneric_light_003.ogg",
+"dur": 0.137982,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGeneric_light_004.ogg",
+"dur": 0.14034,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGlass_heavy_000.ogg",
+"dur": 0.241224,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGlass_heavy_001.ogg",
+"dur": 0.429002,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGlass_heavy_002.ogg",
+"dur": 0.247166,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGlass_heavy_003.ogg",
+"dur": 0.171542,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGlass_heavy_004.ogg",
+"dur": 0.399184,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGlass_light_000.ogg",
+"dur": 0.209592,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGlass_light_001.ogg",
+"dur": 0.209592,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGlass_light_002.ogg",
+"dur": 0.209592,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGlass_light_003.ogg",
+"dur": 0.209592,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGlass_light_004.ogg",
+"dur": 0.209592,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGlass_medium_000.ogg",
+"dur": 0.543356,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGlass_medium_001.ogg",
+"dur": 0.543356,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGlass_medium_002.ogg",
+"dur": 0.543356,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGlass_medium_003.ogg",
+"dur": 0.543356,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactGlass_medium_004.ogg",
+"dur": 0.543356,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMetal_heavy_000.ogg",
+"dur": 0.167664,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMetal_heavy_001.ogg",
+"dur": 0.359274,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMetal_heavy_002.ogg",
+"dur": 0.117302,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMetal_heavy_003.ogg",
+"dur": 0.206916,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMetal_heavy_004.ogg",
+"dur": 0.13381,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMetal_light_000.ogg",
+"dur": 0.351474,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMetal_light_001.ogg",
+"dur": 0.251837,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMetal_light_002.ogg",
+"dur": 0.235782,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMetal_light_003.ogg",
+"dur": 0.482041,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMetal_light_004.ogg",
+"dur": 0.213401,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMetal_medium_000.ogg",
+"dur": 0.271769,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMetal_medium_001.ogg",
+"dur": 0.143447,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMetal_medium_002.ogg",
+"dur": 0.119138,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMetal_medium_003.ogg",
+"dur": 0.253968,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMetal_medium_004.ogg",
+"dur": 0.109433,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMining_000.ogg",
+"dur": 0.937438,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMining_001.ogg",
+"dur": 0.86941,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMining_002.ogg",
+"dur": 0.804671,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMining_003.ogg",
+"dur": 0.991723,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactMining_004.ogg",
+"dur": 0.830295,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlank_medium_000.ogg",
+"dur": 0.779002,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlank_medium_001.ogg",
+"dur": 0.779002,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlank_medium_002.ogg",
+"dur": 0.779002,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlank_medium_003.ogg",
+"dur": 0.779002,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlank_medium_004.ogg",
+"dur": 0.779002,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlate_heavy_000.ogg",
+"dur": 0.488662,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlate_heavy_001.ogg",
+"dur": 0.352336,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlate_heavy_002.ogg",
+"dur": 0.494195,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlate_heavy_003.ogg",
+"dur": 0.346553,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlate_heavy_004.ogg",
+"dur": 0.55907,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlate_light_000.ogg",
+"dur": 0.542426,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlate_light_001.ogg",
+"dur": 0.654671,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlate_light_002.ogg",
+"dur": 0.488821,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlate_light_003.ogg",
+"dur": 0.527596,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlate_light_004.ogg",
+"dur": 0.656599,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlate_medium_000.ogg",
+"dur": 0.609274,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlate_medium_001.ogg",
+"dur": 0.616213,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlate_medium_002.ogg",
+"dur": 0.515238,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlate_medium_003.ogg",
+"dur": 0.653673,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPlate_medium_004.ogg",
+"dur": 0.534308,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPunch_heavy_000.ogg",
+"dur": 0.649025,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPunch_heavy_001.ogg",
+"dur": 0.535941,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPunch_heavy_002.ogg",
+"dur": 0.457483,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPunch_heavy_003.ogg",
+"dur": 0.47381,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPunch_heavy_004.ogg",
+"dur": 0.536349,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPunch_medium_000.ogg",
+"dur": 0.430544,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPunch_medium_001.ogg",
+"dur": 0.404603,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPunch_medium_002.ogg",
+"dur": 0.541406,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPunch_medium_003.ogg",
+"dur": 0.455261,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactPunch_medium_004.ogg",
+"dur": 0.542925,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactSoft_heavy_000.ogg",
+"dur": 0.505102,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactSoft_heavy_001.ogg",
+"dur": 0.572041,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactSoft_heavy_002.ogg",
+"dur": 0.572313,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactSoft_heavy_003.ogg",
+"dur": 0.544172,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactSoft_heavy_004.ogg",
+"dur": 0.500952,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactSoft_medium_000.ogg",
+"dur": 0.118005,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactSoft_medium_001.ogg",
+"dur": 0.183288,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactSoft_medium_002.ogg",
+"dur": 0.135193,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactSoft_medium_003.ogg",
+"dur": 0.140227,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactSoft_medium_004.ogg",
+"dur": 0.147143,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactTin_medium_000.ogg",
+"dur": 0.158707,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactTin_medium_001.ogg",
+"dur": 0.174308,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactTin_medium_002.ogg",
+"dur": 0.133787,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactTin_medium_003.ogg",
+"dur": 0.214558,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactTin_medium_004.ogg",
+"dur": 0.178549,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactWood_heavy_000.ogg",
+"dur": 0.313039,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactWood_heavy_001.ogg",
+"dur": 0.313039,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactWood_heavy_002.ogg",
+"dur": 0.313039,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactWood_heavy_003.ogg",
+"dur": 0.313039,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactWood_heavy_004.ogg",
+"dur": 0.313039,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactWood_light_000.ogg",
+"dur": 0.265601,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactWood_light_001.ogg",
+"dur": 0.265601,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactWood_light_002.ogg",
+"dur": 0.265601,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactWood_light_003.ogg",
+"dur": 0.265601,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactWood_light_004.ogg",
+"dur": 0.265601,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactWood_medium_000.ogg",
+"dur": 0.332676,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactWood_medium_001.ogg",
+"dur": 0.332676,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactWood_medium_002.ogg",
+"dur": 0.332676,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactWood_medium_003.ogg",
+"dur": 0.332676,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_impact_sounds\\kenney_impact-sounds_extracted\\Audio\\impactWood_medium_004.ogg",
+"dur": 0.332676,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\back_001.ogg",
+"dur": 0.063878,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\back_002.ogg",
+"dur": 0.069841,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\back_003.ogg",
+"dur": 0.09288,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\back_004.ogg",
+"dur": 0.072993,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\bong_001.ogg",
+"dur": 0.122834,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\click_001.ogg",
+"dur": 0.100023,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\click_002.ogg",
+"dur": 0.010023,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\click_003.ogg",
+"dur": 0.010023,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\click_004.ogg",
+"dur": 0.010023,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\click_005.ogg",
+"dur": 0.010023,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\close_001.ogg",
+"dur": 0.147778,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\close_002.ogg",
+"dur": 0.313787,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\close_003.ogg",
+"dur": 0.313787,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\close_004.ogg",
+"dur": 0.32288,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\confirmation_001.ogg",
+"dur": 0.289841,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\confirmation_002.ogg",
+"dur": 0.539002,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\confirmation_003.ogg",
+"dur": 0.322018,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\confirmation_004.ogg",
+"dur": 0.490408,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\drop_001.ogg",
+"dur": 0.109819,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\drop_002.ogg",
+"dur": 0.191088,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\drop_003.ogg",
+"dur": 0.191088,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\drop_004.ogg",
+"dur": 0.286689,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\error_001.ogg",
+"dur": 0.164558,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\error_002.ogg",
+"dur": 0.164558,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\error_003.ogg",
+"dur": 0.533469,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\error_004.ogg",
+"dur": 0.102698,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\error_005.ogg",
+"dur": 0.500045,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\error_006.ogg",
+"dur": 0.500045,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\error_007.ogg",
+"dur": 0.191995,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\error_008.ogg",
+"dur": 0.13932,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\glass_001.ogg",
+"dur": 0.278435,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\glass_002.ogg",
+"dur": 0.125306,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\glass_003.ogg",
+"dur": 0.123673,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\glass_004.ogg",
+"dur": 0.692268,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\glass_005.ogg",
+"dur": 0.110794,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\glass_006.ogg",
+"dur": 0.110794,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\glitch_001.ogg",
+"dur": 0.020023,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\glitch_002.ogg",
+"dur": 0.030023,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\glitch_003.ogg",
+"dur": 0.010023,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\glitch_004.ogg",
+"dur": 0.022902,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\maximize_001.ogg",
+"dur": 0.25839,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\maximize_002.ogg",
+"dur": 0.258277,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\maximize_003.ogg",
+"dur": 0.211859,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\maximize_004.ogg",
+"dur": 0.417959,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\maximize_005.ogg",
+"dur": 0.526372,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\maximize_006.ogg",
+"dur": 0.379955,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\maximize_007.ogg",
+"dur": 0.18576,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\maximize_008.ogg",
+"dur": 0.225351,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\maximize_009.ogg",
+"dur": 0.224785,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\minimize_001.ogg",
+"dur": 0.25839,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\minimize_002.ogg",
+"dur": 0.258277,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\minimize_003.ogg",
+"dur": 0.211859,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\minimize_004.ogg",
+"dur": 0.417959,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\minimize_005.ogg",
+"dur": 0.526372,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\minimize_006.ogg",
+"dur": 0.379955,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\minimize_007.ogg",
+"dur": 0.18576,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\minimize_008.ogg",
+"dur": 0.225351,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\minimize_009.ogg",
+"dur": 0.224785,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\open_001.ogg",
+"dur": 0.147778,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\open_002.ogg",
+"dur": 0.313787,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\open_003.ogg",
+"dur": 0.313787,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\open_004.ogg",
+"dur": 0.32288,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\pluck_001.ogg",
+"dur": 0.102426,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\pluck_002.ogg",
+"dur": 0.164558,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\question_001.ogg",
+"dur": 0.49068,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\question_002.ogg",
+"dur": 0.332517,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\question_003.ogg",
+"dur": 0.332494,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\question_004.ogg",
+"dur": 0.332472,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\scratch_001.ogg",
+"dur": 0.13932,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\scratch_002.ogg",
+"dur": 0.13932,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\scratch_003.ogg",
+"dur": 0.123424,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\scratch_004.ogg",
+"dur": 0.325079,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\scratch_005.ogg",
+"dur": 0.325079,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\scroll_001.ogg",
+"dur": 1.000023,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\scroll_002.ogg",
+"dur": 1.000023,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\scroll_003.ogg",
+"dur": 1.000023,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\scroll_004.ogg",
+"dur": 1.000023,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\scroll_005.ogg",
+"dur": 1.000023,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\select_001.ogg",
+"dur": 0.043288,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\select_002.ogg",
+"dur": 0.043288,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\select_003.ogg",
+"dur": 0.382766,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\select_004.ogg",
+"dur": 0.382766,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\select_005.ogg",
+"dur": 0.382766,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\select_006.ogg",
+"dur": 1.943923,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\select_007.ogg",
+"dur": 0.046939,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\select_008.ogg",
+"dur": 0.046939,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\switch_001.ogg",
+"dur": 0.617664,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\switch_002.ogg",
+"dur": 0.610952,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\switch_003.ogg",
+"dur": 0.5,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\switch_004.ogg",
+"dur": 0.5,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\switch_005.ogg",
+"dur": 0.611927,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\switch_006.ogg",
+"dur": 0.610544,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\switch_007.ogg",
+"dur": 0.614354,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\tick_001.ogg",
+"dur": 0.02322,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\tick_002.ogg",
+"dur": 0.02322,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\tick_004.ogg",
+"dur": 0.054807,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\toggle_001.ogg",
+"dur": 0.13932,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\toggle_002.ogg",
+"dur": 0.13932,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\toggle_003.ogg",
+"dur": 0.13932,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_interface_sounds\\kenney_interface-sounds_extracted\\Audio\\toggle_004.ogg",
+"dur": 0.066168,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\computerNoise_000.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\computerNoise_001.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\computerNoise_002.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\computerNoise_003.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\doorClose_000.ogg",
+"dur": 0.53161,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\doorClose_001.ogg",
+"dur": 0.528594,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\doorClose_002.ogg",
+"dur": 0.532585,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\doorOpen_000.ogg",
+"dur": 0.53161,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\doorOpen_001.ogg",
+"dur": 0.528594,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\doorOpen_002.ogg",
+"dur": 0.532585,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\engineCircular_000.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\engineCircular_001.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\engineCircular_002.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\engineCircular_003.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\engineCircular_004.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\explosionCrunch_000.ogg",
+"dur": 0.77746,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\explosionCrunch_001.ogg",
+"dur": 1.35678,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\explosionCrunch_002.ogg",
+"dur": 1.25576,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\explosionCrunch_003.ogg",
+"dur": 1.553401,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\explosionCrunch_004.ogg",
+"dur": 1.980136,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\forceField_000.ogg",
+"dur": 0.954014,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\forceField_001.ogg",
+"dur": 0.953424,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\forceField_002.ogg",
+"dur": 0.955079,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\forceField_003.ogg",
+"dur": 0.955941,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\forceField_004.ogg",
+"dur": 0.954444,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\impactMetal_000.ogg",
+"dur": 0.634898,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\impactMetal_001.ogg",
+"dur": 0.687574,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\impactMetal_002.ogg",
+"dur": 0.471111,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\impactMetal_003.ogg",
+"dur": 0.77678,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\impactMetal_004.ogg",
+"dur": 0.389524,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\laserLarge_000.ogg",
+"dur": 0.676644,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\laserLarge_001.ogg",
+"dur": 0.720998,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\laserLarge_002.ogg",
+"dur": 0.743583,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\laserLarge_003.ogg",
+"dur": 0.715782,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\laserLarge_004.ogg",
+"dur": 0.693197,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\laserRetro_000.ogg",
+"dur": 0.23542,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\laserRetro_001.ogg",
+"dur": 0.23551,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\laserRetro_002.ogg",
+"dur": 0.255057,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\laserRetro_003.ogg",
+"dur": 0.254785,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\laserRetro_004.ogg",
+"dur": 0.278639,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\laserSmall_000.ogg",
+"dur": 0.239206,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\laserSmall_001.ogg",
+"dur": 0.247347,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\laserSmall_002.ogg",
+"dur": 0.344263,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\laserSmall_003.ogg",
+"dur": 0.300363,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\laserSmall_004.ogg",
+"dur": 0.414331,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\lowFrequency_explosion_000.ogg",
+"dur": 2.000045,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\lowFrequency_explosion_001.ogg",
+"dur": 1.000045,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\slime_000.ogg",
+"dur": 0.5,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\slime_001.ogg",
+"dur": 4.709841,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngineLarge_000.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngineLarge_001.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngineLarge_002.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngineLarge_003.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngineLarge_004.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngineLow_000.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngineLow_001.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngineLow_002.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngineLow_003.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngineLow_004.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngineSmall_000.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngineSmall_001.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngineSmall_002.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngineSmall_003.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngineSmall_004.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngine_000.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngine_001.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngine_002.ogg",
+"dur": 5.000045,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\spaceEngine_003.ogg",
+"dur": 5.000045,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\thrusterFire_000.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\thrusterFire_001.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\thrusterFire_002.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\thrusterFire_003.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "kenney_sci_fi_sounds\\kenney_sci-fi-sounds_extracted\\Audio\\thrusterFire_004.ogg",
+"dur": 5.0,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\beep_01.ogg",
+"dur": 0.324083,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\beep_02.ogg",
+"dur": 0.410938,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\beep_03.ogg",
+"dur": 0.235193,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\explosion_01.ogg",
+"dur": 1.840204,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\explosion_02.ogg",
+"dur": 1.229025,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\loop_ambient_01.ogg",
+"dur": 6.223946,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\loop_ambient_weird.ogg",
+"dur": 3.202358,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\loop_machine_01.ogg",
+"dur": 3.113923,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\loop_machine_02.ogg",
+"dur": 3.201247,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\loop_machine_03.ogg",
+"dur": 4.663469,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\misc_01.ogg",
+"dur": 0.359354,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\misc_02.ogg",
+"dur": 0.575938,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\misc_03.ogg",
+"dur": 1.468662,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\misc_04.ogg",
+"dur": 0.791134,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\misc_05.ogg",
+"dur": 0.568813,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\misc_06.ogg",
+"dur": 0.862271,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\misc_07.ogg",
+"dur": 0.533271,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\misc_08.ogg",
+"dur": 0.571156,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\misc_09.ogg",
+"dur": 1.297029,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\misc_10.ogg",
+"dur": 0.885873,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\misc_11.ogg",
+"dur": 0.61195,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\misc_12.ogg",
+"dur": 0.820952,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\retro_beep_01.ogg",
+"dur": 0.510068,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\retro_beep_02.ogg",
+"dur": 0.40805,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\retro_beep_03.ogg",
+"dur": 0.533265,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\retro_beep_04.ogg",
+"dur": 0.721224,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\retro_beep_05.ogg",
+"dur": 0.694989,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\retro_beep_06.ogg",
+"dur": 0.673152,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\retro_explosion.ogg",
+"dur": 1.002993,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\retro_laser_01.ogg",
+"dur": 0.532585,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\retro_laser_02.ogg",
+"dur": 1.244014,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\rocket_01.ogg",
+"dur": 2.051375,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\shoot_01.ogg",
+"dur": 0.253354,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\shoot_02.ogg",
+"dur": 0.148833,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\teleport_01.ogg",
+"dur": 0.447104,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\teleport_02.ogg",
+"dur": 1.743946,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\terminal_01.ogg",
+"dur": 0.397146,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\terminal_02.ogg",
+"dur": 0.331208,
+"sr": 48000,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\terminal_03.ogg",
+"dur": 0.357664,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\terminal_04.ogg",
+"dur": 0.252608,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\terminal_05.ogg",
+"dur": 0.378889,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\terminal_06.ogg",
+"dur": 0.310884,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\terminal_07.ogg",
+"dur": 0.255601,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\terminal_08.ogg",
+"dur": 0.283787,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\terminal_09.ogg",
+"dur": 0.289615,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\weird_01.ogg",
+"dur": 0.695873,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\weird_02.ogg",
+"dur": 1.039569,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\weird_03.ogg",
+"dur": 0.961633,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\weird_04.ogg",
+"dur": 1.899932,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_50_cc0_scifi_sfx\\sci-fi-sfx_extracted\\weird_05.ogg",
+"dur": 0.419864,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_caustic_chip\\CausticChip16.flac",
+"dur": 92.24,
+"sr": 96000,
+"ch": 1,
+"codec": "flac",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_click_qubodup\\click.wav",
+"dur": 0.038277,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s24le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_defect_motor_loop_fan\\fan_interval.wav",
+"dur": 3.010748,
+"sr": 44100,
+"ch": 2,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_electronic_device_loop\\qubodup-edev.flac",
+"dur": 1.735417,
+"sr": 96000,
+"ch": 1,
+"codec": "flac",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_glitchy_battle\\Battle dirty.ogg",
+"dur": 46.545465,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_glitchy_battle\\Battle_0.ogg",
+"dur": 46.545465,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_glitch_stairs\\glitchstairs_6.ogg",
+"dur": 117.59746,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\preview.ogg",
+"dur": 12.25,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Generated Typing\\generated-001_slowest.wav",
+"dur": 6.812494,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Generated Typing\\generated-002_slower.wav",
+"dur": 8.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Generated Typing\\generated-003_slow.wav",
+"dur": 9.0,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Generated Typing\\generated-004_medium.wav",
+"dur": 5.874989,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Generated Typing\\generated-005_fast.wav",
+"dur": 12.062494,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Generated Typing\\generated-006_faster.wav",
+"dur": 9.374989,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Generated Typing\\generated-007_irregular.wav",
+"dur": 6.5,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Human Typing\\human_vel-001.wav",
+"dur": 9.0,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Human Typing\\human_vel-002.wav",
+"dur": 8.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Human Typing\\human_vel-003.wav",
+"dur": 6.0,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Human Typing\\human_vel-004.wav",
+"dur": 6.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Human Typing\\human_vel-005.wav",
+"dur": 7.5,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Human Typing\\human_vel-006.wav",
+"dur": 5.374989,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Human Typing\\human_vel-007.wav",
+"dur": 6.5,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Human Typing\\human_vel-008.wav",
+"dur": 7.5,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Human Typing\\human_vel-009.wav",
+"dur": 4.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Human Typing\\human_vel-010.wav",
+"dur": 3.656259,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-001.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-002.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-003.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-004.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-005.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-006.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-007.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-008.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-009.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-010.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-011.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-012.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-013.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-014.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-015.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-016.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-017.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-018.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-019.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-020.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-021.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-022.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-023.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-024.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-025.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-026.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-027.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-028.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-029.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-030.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-031.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_keyboard_soundpack_1\\unicae_games_keyboard_soundpack_1_0_extracted\\Single Keys\\keypress-032.wav",
+"dur": 0.25,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_laser_sound_effects\\sfx_laser_1.mp3",
+"dur": 0.215292,
+"sr": 48000,
+"ch": 2,
+"codec": "mp3",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_laser_sound_effects\\sfx_laser_2.mp3",
+"dur": 0.235458,
+"sr": 48000,
+"ch": 2,
+"codec": "mp3",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_laser_sound_effects\\sfx_laser_3.mp3",
+"dur": 0.211917,
+"sr": 48000,
+"ch": 2,
+"codec": "mp3",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_laser_sound_effects\\sfx_laser_4.mp3",
+"dur": 0.316208,
+"sr": 48000,
+"ch": 2,
+"codec": "mp3",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_laser_sound_effects\\sfx_laser_5.mp3",
+"dur": 0.218646,
+"sr": 48000,
+"ch": 2,
+"codec": "mp3",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_laser_sound_effects\\sfx_laser_6.mp3",
+"dur": 0.218646,
+"sr": 48000,
+"ch": 2,
+"codec": "mp3",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_lofi_chiptune_glitch_dnb\\OldBrokenRadio.mp3",
+"dur": 106.608913,
+"sr": 44100,
+"ch": 2,
+"codec": "mp3",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_middle_mouse_click\\middle-click-press.wav",
+"dur": 0.074739,
+"sr": 44100,
+"ch": 2,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_middle_mouse_click\\middle-click-release.wav",
+"dur": 0.072472,
+"sr": 44100,
+"ch": 2,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_mouse_click_lfa\\mouseclick.wav",
+"dur": 0.109773,
+"sr": 44100,
+"ch": 1,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_noisy_battle\\noisy_battle_4.ogg",
+"dur": 99.996735,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_retro_computer_noise\\computer-noise_0.mp3",
+"dur": 79.882438,
+"sr": 44100,
+"ch": 2,
+"codec": "mp3",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_scifi_ambience_sfx\\SFX SCI FI Computer room ambience_0.mp3",
+"dur": 15.0465,
+"sr": 44100,
+"ch": 2,
+"codec": "mp3",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_scifi_ambience_sfx\\SFX SCI FI Hum_0.mp3",
+"dur": 15.0465,
+"sr": 44100,
+"ch": 2,
+"codec": "mp3",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_short_alarm\\alarm_0.ogg",
+"dur": 1.706712,
+"sr": 44100,
+"ch": 2,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_space_shoot_sounds\\alienshoot1.wav",
+"dur": 0.629864,
+"sr": 44100,
+"ch": 2,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_space_shoot_sounds\\alienshoot2.wav",
+"dur": 0.616508,
+"sr": 44100,
+"ch": 2,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_space_shoot_sounds\\alienshoot3.wav",
+"dur": 0.689683,
+"sr": 44100,
+"ch": 2,
+"codec": "pcm_s16le",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "oga_typing_soundeffect\\typing_0.ogg",
+"dur": 4.991383,
+"sr": 44100,
+"ch": 1,
+"codec": "vorbis",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "pixabay_digital_rupture_456758\\openmindaudio-glitch-bass-intro-digital-rupture-cyber-tension-456758.mp3",
+"dur": 166.008,
+"sr": 48000,
+"ch": 2,
+"codec": "mp3",
+"mean_db": null,
+"max_db": null
+},
+{
+"path": "pixabay_dynamic_glitch_179500\\the_mountain-dynamic-glitch-179500.mp3",
+"dur": 170.893063,
+"sr": 44100,
+"ch": 2,
+"codec": "mp3",
+"mean_db": null,
+"max_db": null
+}
+]
